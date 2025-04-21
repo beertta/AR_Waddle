@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 0
+  m_GuidHigh: 0
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5065122968520361890
+      m_GuidHigh: 14854539977926559882
+    m_SerializedTextureGuid:
+      m_GuidLow: 7941116411800714310
+      m_GuidHigh: 3505989679479793865
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 1
+    m_Texture: {fileID: 2800000, guid: 7d67fc46834d6e34c92894b709c7a730, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4876292795560291614
+      m_GuidHigh: 3292246188820870272
+    m_SerializedTextureGuid:
+      m_GuidLow: 1784670342462275548
+      m_GuidHigh: 3213864866463332457
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 2
+    m_Texture: {fileID: 2800000, guid: 8ba37fdc6c3818c469b8a77911f1992c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5560250050065159635
+      m_GuidHigh: 4253117074851994788
+    m_SerializedTextureGuid:
+      m_GuidLow: 4576919476554366967
+      m_GuidHigh: 1093896987078152312
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 3
+    m_Texture: {fileID: 2800000, guid: ad96fff77c033f8478d0a997834d2e0f, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5046843982337690133
+      m_GuidHigh: 109743283111570056
+    m_SerializedTextureGuid:
+      m_GuidLow: 4838106402899109338
+      m_GuidHigh: 2018126543915817706
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 4
+    m_Texture: {fileID: 2800000, guid: da5825da68234324ea9ae33166d3011c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4888047829224743320
+      m_GuidHigh: 165776683500549295
+    m_SerializedTextureGuid:
+      m_GuidLow: 13624564378921620753
+      m_GuidHigh: 16387424144750715387
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 5
+    m_Texture: {fileID: 2800000, guid: d91055112d1dbd14fba186736fd36be3, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5052047262961827708
+      m_GuidHigh: 2373314764966184102
+    m_SerializedTextureGuid:
+      m_GuidLow: 825446825144190553
+      m_GuidHigh: 14659065571262208824
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 6
+    m_Texture: {fileID: 2800000, guid: 99b1865993830b74381b3e5278766fcb, type: 3}
