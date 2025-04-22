@@ -27,7 +27,7 @@ public class PanelManager : MonoBehaviour
         scoreUI.SetActive(true);
         timerUI.SetActive(true);
 
-        MoleManager.Instance.IniciarJuego();
+        
     }
 
     public void MostrarComoJugar()
